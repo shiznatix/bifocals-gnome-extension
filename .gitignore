@@ -10,4 +10,6 @@ gschemas.compiled
 uv.lock
 .github
 
-.claude/
+__pycache__/
+.claude/*
+!.claude/skills/
